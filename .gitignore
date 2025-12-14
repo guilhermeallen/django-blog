@@ -1,0 +1,16 @@
+# Arquivos de sistema e Python
+__pycache__/
+*.pyc
+
+# Ambiente Virtual (Não suba isso nunca!)
+venv/
+env/
+
+# Variáveis de Ambiente e Segredos (CRÍTICO)
+.env
+
+# Banco de dados local (Geralmente não subimos o banco SQLite de dev)
+db.sqlite3
+
+# Imagens enviadas por usuários (Media)
+media/
